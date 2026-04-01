@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "e995d7e0ca6d40f7",
+    "type": "split",
+    "children": [
+      {
+        "id": "7387e62f68b70be9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aa375e2d5cb0af1f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Losing semester of CS education/Linux （WSL2）Basic using skill.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Linux （WSL2）Basic using skill"
+            }
+          },
+          {
+            "id": "f303f7b19bd7d2e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data structure/Linear Data Structure/Queue and FIFO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Queue and FIFO"
+            }
+          },
+          {
+            "id": "f6447eccc9c03dea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Losing semester of CS education/Shell tool.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shell tool"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d01b14d80d66d16e",
+    "type": "split",
+    "children": [
+      {
+        "id": "4f0e9b01c5ff0a89",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c47bd1618c9b3591",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "904990cdc930a9b4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "f7758794b51b8b44",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a37d41d9e6f84f12",
+    "type": "split",
+    "children": [
+      {
+        "id": "da4ffe0b92c5ed77",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "19be87a63bd86ce2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Data structure/Linear Data Structure/Stack -- Leetcode.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Stack -- Leetcode 的反向链接列表"
+            }
+          },
+          {
+            "id": "84b65632cd565f39",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Data structure/Linear Data Structure/Stack -- Leetcode.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Stack -- Leetcode 的出链列表"
+            }
+          },
+          {
+            "id": "51ba24f5f214e9ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "09baefc57e8d2944",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "8b51425677faee1a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Data structure/Linear Data Structure/Stack -- Leetcode.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Stack -- Leetcode 的大纲"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "c47bd1618c9b3591",
+  "lastOpenFiles": [
+    "2026-04-01.md",
+    "未命名.canvas",
+    "未命名.base",
+    "未命名 1.base",
+    "Data structure/Linear Data Structure/Stack -- Leetcode.md",
+    "Data structure/Linear Data Structure/Queue and FIFO.md",
+    "Losing semester of CS education/Linux （WSL2）Basic using skill.md",
+    "Data structure/Linear Data Structure",
+    "Data structure/Linklist",
+    "Losing semester of CS education/Shell tool.md",
+    "创建链接.md",
+    "欢迎.md",
+    "Data structure/Linear Data Structure/Stack and LIFO.md",
+    "Queue and FIFO",
+    "C Language/C useful functions and codes.md",
+    "Losing semester of CS education",
+    "C Language/Variable Argument.md",
+    "C Language/Random Number.md",
+    "C++ Language/C++ Stanford CS106L.md",
+    "Data structure/Linklist/Reverse line&loop composed linklist.md",
+    "Data structure/Linklist/Linklist in Leetcode.md",
+    "Data structure/Linklist/Linklist.md",
+    "C++ Language",
+    "C Language",
+    "Data structure"
+  ]
+}
