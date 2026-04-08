@@ -27,5 +27,17 @@
 	7. mv
 	8. cp
 	9. mkdir
+	   创建新目录
 	10. man
-	11. 
+4. 关于文件
+	1. 创建新文件：
+		1. `touch `创建新文件
+		2. `nano xx.c`系统的文本编辑器
+		3. `vim xx.c`使用vim编辑器编辑
+		4. `./xx.out`运行
+		5. `rm`删除指令
+			1. `rm FILENAME`delete file
+			2. `rm -f DIRECNAME` delete
+			3. `rm -r DIRECNAME`递归删除
+			4. `rm -rf DIRECNAME`
+		6. 

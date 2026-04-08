@@ -76,6 +76,28 @@
 	
 	```
 
+#Circle_Queue循环队列
 
+一般使用数组实现。
 
+- 定义
+  
+  ```c
+  #include <stdio.h>
+  
+  typedef struct circleQueue {
+	  int size;
+	  Elemtype* array;
+	  Elemtype* end1, end2;
+  }
+  
+  // empty
+  end1 == end2;
+  
+  // full
+  end1 + 1 - end2 == 0 (MOD SIZE);
+  
+  
+  ```
+  
 

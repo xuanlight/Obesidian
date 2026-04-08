@@ -4,53 +4,38 @@
     "type": "split",
     "children": [
       {
-        "id": "7387e62f68b70be9",
+        "id": "ec614a0a3b8545df",
         "type": "tabs",
         "children": [
           {
-            "id": "aa375e2d5cb0af1f",
+            "id": "3f8963d2f4600f35",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Losing semester of CS education/Linux （WSL2）Basic using skill.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Linux （WSL2）Basic using skill"
-            }
-          },
-          {
-            "id": "f303f7b19bd7d2e8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data structure/Linear Data Structure/Queue and FIFO.md",
+                "file": "Data structure/Linear Data Structure/Stack -- Leetcode.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Queue and FIFO"
+              "title": "Stack -- Leetcode"
             }
           },
           {
-            "id": "f6447eccc9c03dea",
+            "id": "b095024af378f934",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Losing semester of CS education/Shell tool.md",
+                "file": "C++ Language/C++ primer plus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Shell tool"
+              "title": "C++ primer plus"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -107,7 +92,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "a37d41d9e6f84f12",
@@ -213,32 +199,42 @@
       "bases:新建数据库": false
     }
   },
-  "active": "c47bd1618c9b3591",
+  "active": "3f8963d2f4600f35",
   "lastOpenFiles": [
-    "2026-04-01.md",
-    "未命名.canvas",
-    "未命名.base",
-    "未命名 1.base",
-    "Data structure/Linear Data Structure/Stack -- Leetcode.md",
     "Data structure/Linear Data Structure/Queue and FIFO.md",
+    "C++ Language/C++ Stanford CS106L.md",
+    "C Language/Linux & C integrated learning.md",
+    "C Language/C useful functions and codes.md",
+    "C++ Language/C++ primer plus.md",
+    "C++ Language/C++ Stanford CS 106b abstraction of programming and C++ 2026.md",
+    "Photos",
+    "Photos/Pasted image 20260406150601.png",
+    "未命名 1.base",
+    "Computer Systems/Linux and computer system structure.md",
+    "Losing semester of CS education/Vim编辑器使用技巧.md",
+    "未命名",
+    "未命名.canvas",
     "Losing semester of CS education/Linux （WSL2）Basic using skill.md",
+    "Losing semester of CS education/Shell tool.md",
+    "C++ Language/Runoob cpp.md",
+    "Photos/Pasted image 20260404110801.png",
+    "Project Info/C++ primary.md",
+    "Project Info",
+    "Computer Systems",
+    "C Language/Random Number.md",
+    "Data structure/Linear Data Structure/Stack -- Leetcode.md",
+    "Data structure/Linear Data Structure/Stack and LIFO.md",
+    "2026-04-01.md",
+    "未命名.base",
     "Data structure/Linear Data Structure",
     "Data structure/Linklist",
-    "Losing semester of CS education/Shell tool.md",
     "创建链接.md",
     "欢迎.md",
-    "Data structure/Linear Data Structure/Stack and LIFO.md",
     "Queue and FIFO",
-    "C Language/C useful functions and codes.md",
     "Losing semester of CS education",
     "C Language/Variable Argument.md",
-    "C Language/Random Number.md",
-    "C++ Language/C++ Stanford CS106L.md",
     "Data structure/Linklist/Reverse line&loop composed linklist.md",
     "Data structure/Linklist/Linklist in Leetcode.md",
-    "Data structure/Linklist/Linklist.md",
-    "C++ Language",
-    "C Language",
-    "Data structure"
+    "Data structure/Linklist/Linklist.md"
   ]
 }
